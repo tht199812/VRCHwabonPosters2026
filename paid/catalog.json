@@ -36,12 +36,12 @@
     {
       "id": 4,
       "enabled": true,
-      "title": "Stand Up Live Party",
+      "title": "원사모 (TEYVAT.2607)",
       "mode": 1,
-      "target": "grp_9c4aab2a-ecb1-4d6e-957a-1bd772013da8",
-      "start": 1795273200,
-      "end": 1795878000,
-      "imageRevision": "8574d0ce57bbefeeb8065eaeab5f7d324be8843556918acc2b6094351601f888"
+      "target": "grp_78bd583a-94ec-4d93-aa18-0b6c84674fe8",
+      "start": 1795878000,
+      "end": 1797087600,
+      "imageRevision": "6ce5f4676f9c27d67e9a1c33deaefba84788f185e661807bd1625b5ca6168f73"
     },
     {
       "id": 5,
@@ -115,9 +115,9 @@
     }
   ],
   "atlasRevisions": [
-    "87ae792ac435b7171cdebf2d1516631818ffeffc4b759962e65632f52922bf74",
+    "b15f805fc589ea7205debc6469627ab252b963749b2ba997102985788f20dfac",
     "f77c14674d2761b09bfeeb3a825b54aa600b0a3f846e4930f86ab9fdc8d51084",
     "44231ca997f9cb3b28c78a63c221f406b6774967e09431bb6f8bf67d4e4b14f2"
   ],
-  "revision": "be34d364752048164d72d7e9d2c2dc90fc9857b94c37115f708e57c0a27182c9"
+  "revision": "00441e1f92cad0d5ea082c6e60ef982af03619feb30480a101f6fcc28d7e6991"
 }
