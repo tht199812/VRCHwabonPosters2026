@@ -66,12 +66,12 @@
     {
       "id": 7,
       "enabled": true,
-      "title": "Our Made",
-      "mode": 1,
-      "target": "grp_3c5aa4d8-62ea-4ce9-b335-435d73504ed1",
-      "start": 1793458800,
-      "end": 1796050800,
-      "imageRevision": "7d7565c6bb62d2a76d016b09c89041b13dd4d997ca8d189b5cdfc7cbec42f88e"
+      "title": "Studio KEEP",
+      "mode": 0,
+      "target": "https://heliotrope-wound-b68.notion.site/Studio-KEEP-30ea4507cdaf80eb943bd4d2641ea1fe",
+      "start": 1796050800,
+      "end": 1798470000,
+      "imageRevision": "749fc556ce8ea2a43cb0997ba32cbc097e6c7f82d1ae9f9f27586200453b2dd6"
     },
     {
       "id": 8,
@@ -116,8 +116,8 @@
   ],
   "atlasRevisions": [
     "fc2e1137ecfe01a5576b4af3a721a728e71b96db4012deef31b1271a343edc64",
-    "56356be25901797cf630700974c58b09162e51b47568ca690a69f52f67f3f25f",
+    "72959c0599d03ea3a1d3697e4164ceccfc996b7f5aff049349fa383ae65afd14",
     "16ea5a4512f4d24d7ea62d2ab08737fda291e11c2cabd9756b254ea9a44b57bf"
   ],
-  "revision": "6ded31fbfbec1bbc731dd09623cc04479c5c307ee9e28271e4927100725bb140"
+  "revision": "9ee1f64dc380ce17da30a7945f278603218da6e4c540ca6a3f12bf3cfa98f8c7"
 }
