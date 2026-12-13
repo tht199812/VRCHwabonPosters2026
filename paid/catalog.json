@@ -29,8 +29,8 @@
       "title": "보고프구2",
       "mode": 0,
       "target": "https://discord.com/invite/AEVagPPAQU",
-      "start": 1795964400,
-      "end": 1797174000,
+      "start": 1797174000,
+      "end": 1798383600,
       "imageRevision": "917bc13e53146079bdc6dd7a59ffd1ed4b5e70b31b926022c8f8c205409c2184"
     },
     {
@@ -119,5 +119,5 @@
     "72959c0599d03ea3a1d3697e4164ceccfc996b7f5aff049349fa383ae65afd14",
     "16ea5a4512f4d24d7ea62d2ab08737fda291e11c2cabd9756b254ea9a44b57bf"
   ],
-  "revision": "5b7bca37258ba14cdd3c0298189e3685621971c5d08c8da1ed862a0cb2b5cb6f"
+  "revision": "de58d221081e182a268648ffbc2893650950de4e391221dad8612f20488a434e"
 }
