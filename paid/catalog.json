@@ -49,8 +49,8 @@
       "title": "벚꽃여관 (Sakura Ryokan)",
       "mode": 1,
       "target": "grp_f7c21096-fe99-4720-aff4-0a715a60b1a6",
-      "start": 1795385144,
-      "end": 1797199544,
+      "start": 1797199544,
+      "end": 1799618744,
       "imageRevision": "f5adb29c188261c65942818f54e433cf5e90ca92b98bb353d39f459a5473d59b"
     },
     {
@@ -119,5 +119,5 @@
     "72959c0599d03ea3a1d3697e4164ceccfc996b7f5aff049349fa383ae65afd14",
     "16ea5a4512f4d24d7ea62d2ab08737fda291e11c2cabd9756b254ea9a44b57bf"
   ],
-  "revision": "de58d221081e182a268648ffbc2893650950de4e391221dad8612f20488a434e"
+  "revision": "4dea946a0008014f9f82ca7a06f99f1022ac90cdab60a7570d049ae4fdb5f731"
 }
