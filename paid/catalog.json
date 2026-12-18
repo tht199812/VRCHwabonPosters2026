@@ -86,12 +86,12 @@
     {
       "id": 9,
       "enabled": true,
-      "title": "달빛마리나교류의밤",
-      "mode": 1,
-      "target": "grp_3f7f12c8-04b5-4c85-ab80-e0f73ef4ee14",
-      "start": 1795186800,
-      "end": 1797606000,
-      "imageRevision": "140459e926cb2ae9ff11f9b991675d7e7cbf1a2b81911fa80445f20286237c2c"
+      "title": "Spirit Garden LiLiy 2027 직원모집",
+      "mode": 0,
+      "target": "@Garden_LiLiy2",
+      "start": 1797606000,
+      "end": 1797865200,
+      "imageRevision": "c3e207490c38be440ef26f38776356e6eedf27b08994087333066c7a4582fd76"
     },
     {
       "id": 10,
@@ -117,7 +117,7 @@
   "atlasRevisions": [
     "24dafe658f9dfa56727c8cd9995c020aeeeda265b604891a8df8e7a52c8fd7c5",
     "72959c0599d03ea3a1d3697e4164ceccfc996b7f5aff049349fa383ae65afd14",
-    "16ea5a4512f4d24d7ea62d2ab08737fda291e11c2cabd9756b254ea9a44b57bf"
+    "cdb0bc43fbe97f51181208244c3798122ed22a31aa054931f1c9b9d6af1282d2"
   ],
-  "revision": "52e5c2f943c219307e0bc3267a6fe2a08d32f5c32373f33af3b852215bee68ed"
+  "revision": "1f6295f277dbc41fea32c21e57f793bfdcc5440fde3e895fd433a1a6c11fb2bf"
 }
