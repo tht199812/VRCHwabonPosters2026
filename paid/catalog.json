@@ -36,12 +36,12 @@
     {
       "id": 4,
       "enabled": true,
-      "title": "원사모 (TEYVAT.2607)",
-      "mode": 1,
-      "target": "grp_78bd583a-94ec-4d93-aa18-0b6c84674fe8",
-      "start": 1797087600,
-      "end": 1797692400,
-      "imageRevision": "6ce5f4676f9c27d67e9a1c33deaefba84788f185e661807bd1625b5ca6168f73"
+      "title": "빈 슬롯",
+      "mode": 3,
+      "target": "",
+      "start": 0,
+      "end": 0,
+      "imageRevision": "eb64cf4d9cb57a9785e4588caa35a09a98956bf4fd82d2c77ec18bff5f65d9da"
     },
     {
       "id": 5,
@@ -115,9 +115,9 @@
     }
   ],
   "atlasRevisions": [
-    "24dafe658f9dfa56727c8cd9995c020aeeeda265b604891a8df8e7a52c8fd7c5",
+    "45cf46feff355f966b23c8a52118ad0ab303a362c590c29141e9b297ae9faee3",
     "72959c0599d03ea3a1d3697e4164ceccfc996b7f5aff049349fa383ae65afd14",
     "cdb0bc43fbe97f51181208244c3798122ed22a31aa054931f1c9b9d6af1282d2"
   ],
-  "revision": "1f6295f277dbc41fea32c21e57f793bfdcc5440fde3e895fd433a1a6c11fb2bf"
+  "revision": "51d7e5a201bd1960265fa42ab2bef2a472be6c2b503caa31b9d03317d29acfdb"
 }
