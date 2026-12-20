@@ -36,12 +36,12 @@
     {
       "id": 4,
       "enabled": true,
-      "title": "빈 슬롯",
-      "mode": 3,
-      "target": "",
-      "start": 0,
-      "end": 0,
-      "imageRevision": "eb64cf4d9cb57a9785e4588caa35a09a98956bf4fd82d2c77ec18bff5f65d9da"
+      "title": "달빛마리나교류의밤",
+      "mode": 1,
+      "target": "grp_3f7f12c8-04b5-4c85-ab80-e0f73ef4ee14",
+      "start": 1797768094,
+      "end": 1800187294,
+      "imageRevision": "aa9d21869cb386b18636d5a6f8f454f42e57609109e5623b0941ab6f6b291c21"
     },
     {
       "id": 5,
@@ -115,9 +115,9 @@
     }
   ],
   "atlasRevisions": [
-    "45cf46feff355f966b23c8a52118ad0ab303a362c590c29141e9b297ae9faee3",
+    "5d319ecc095eca2d86bbe40062cf56e27e0153b3208085c49e63996598b9b2ba",
     "72959c0599d03ea3a1d3697e4164ceccfc996b7f5aff049349fa383ae65afd14",
     "cdb0bc43fbe97f51181208244c3798122ed22a31aa054931f1c9b9d6af1282d2"
   ],
-  "revision": "51d7e5a201bd1960265fa42ab2bef2a472be6c2b503caa31b9d03317d29acfdb"
+  "revision": "13378bdc4a4fe7ed626950f01a113f7702a440bc1aa0a25ebd54f8f85223c2d7"
 }
