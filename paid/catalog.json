@@ -66,22 +66,22 @@
     {
       "id": 7,
       "enabled": true,
-      "title": "Studio KEEP",
-      "mode": 0,
-      "target": "https://heliotrope-wound-b68.notion.site/Studio-KEEP-30ea4507cdaf80eb943bd4d2641ea1fe",
-      "start": 1796050800,
-      "end": 1798470000,
-      "imageRevision": "749fc556ce8ea2a43cb0997ba32cbc097e6c7f82d1ae9f9f27586200453b2dd6"
+      "title": "빈 슬롯",
+      "mode": 3,
+      "target": "",
+      "start": 0,
+      "end": 0,
+      "imageRevision": "eb64cf4d9cb57a9785e4588caa35a09a98956bf4fd82d2c77ec18bff5f65d9da"
     },
     {
       "id": 8,
       "enabled": true,
-      "title": "SpeakUP",
-      "mode": 1,
-      "target": "grp_062ceb5f-f081-4cff-a7e4-21417b0de60a",
-      "start": 1796137200,
-      "end": 1798470000,
-      "imageRevision": "68ba91a66e1aa3e97b9f079787e0a39c8cbea822aa6cff553303dcdab92d8e78"
+      "title": "빈 슬롯",
+      "mode": 3,
+      "target": "",
+      "start": 0,
+      "end": 0,
+      "imageRevision": "eb64cf4d9cb57a9785e4588caa35a09a98956bf4fd82d2c77ec18bff5f65d9da"
     },
     {
       "id": 9,
@@ -116,8 +116,8 @@
   ],
   "atlasRevisions": [
     "b09eafd936eca26f48285cec6bce7d1730a19a860bba1d36d007b73c75e0fa77",
-    "ee65f217a24ff6bd92250bc600196da0f35d73c07fb7ac0ed04129e61d822ef1",
+    "62b4c0a6551683ecb9675f6134ba8d29e13996674bb9cfbd1288baed5597f9a0",
     "5a53c3a1fffcea0e49eb3e24af0b7635517285ac0cc31fe4b7db5259276d2fb1"
   ],
-  "revision": "4b886905f9e92cb9e78a84acc0988d3b7b3cee269742836261ce27601afa6f4c"
+  "revision": "28875f2bcdac6b3d94e7da807c20553990c9010ba9481ed17bcbb221f557e027"
 }
