@@ -77,8 +77,8 @@
       "id": 8,
       "enabled": true,
       "title": "SpeakUP",
-      "mode": 0,
-      "target": "https://vrc.group/SPKUP.6914",
+      "mode": 1,
+      "target": "grp_062ceb5f-f081-4cff-a7e4-21417b0de60a",
       "start": 1798470000,
       "end": 1815231600,
       "imageRevision": "68ba91a66e1aa3e97b9f079787e0a39c8cbea822aa6cff553303dcdab92d8e78"
@@ -119,5 +119,5 @@
     "158ab8121a9364b465dc2961f018cf8fc6b4a6053e0e22428a727c7423363acb",
     "b6b69c5736ff970180716588f5cbac0059ae6b9d6980cf73becc4113c6382197"
   ],
-  "revision": "76034271b1f97e91847f503aacf1a4393c0894903d1d1698cb9c73671b98412c"
+  "revision": "da3e4b2927b3b12c25a269e21b4f58ce8ac4845eec574ccf745c3562f2565832"
 }
