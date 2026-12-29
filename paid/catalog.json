@@ -76,12 +76,12 @@
     {
       "id": 8,
       "enabled": true,
-      "title": "빈 슬롯",
-      "mode": 3,
-      "target": "",
-      "start": 0,
-      "end": 0,
-      "imageRevision": "eb64cf4d9cb57a9785e4588caa35a09a98956bf4fd82d2c77ec18bff5f65d9da"
+      "title": "SpeakUP",
+      "mode": 1,
+      "target": "grp_062ceb5f-f081-4cff-a7e4-21417b0de60a",
+      "start": 1798470000,
+      "end": 1815231600,
+      "imageRevision": "68ba91a66e1aa3e97b9f079787e0a39c8cbea822aa6cff553303dcdab92d8e78"
     },
     {
       "id": 9,
@@ -116,8 +116,8 @@
   ],
   "atlasRevisions": [
     "b09eafd936eca26f48285cec6bce7d1730a19a860bba1d36d007b73c75e0fa77",
-    "62b4c0a6551683ecb9675f6134ba8d29e13996674bb9cfbd1288baed5597f9a0",
+    "158ab8121a9364b465dc2961f018cf8fc6b4a6053e0e22428a727c7423363acb",
     "5a53c3a1fffcea0e49eb3e24af0b7635517285ac0cc31fe4b7db5259276d2fb1"
   ],
-  "revision": "28875f2bcdac6b3d94e7da807c20553990c9010ba9481ed17bcbb221f557e027"
+  "revision": "d92c98c91fe125be7274008dbfc39b001e631dbbeb002806ba80c7d330bea7e8"
 }
