@@ -96,12 +96,12 @@
     {
       "id": 10,
       "enabled": true,
-      "title": "VIVIAN / 데아",
-      "mode": 0,
-      "target": "https://seodea.booth.pm/",
-      "start": 1793718000,
-      "end": 1798556400,
-      "imageRevision": "4b058b07e4665e855f635da9c126f4d6f4867782548cb3f71258fbaa16a86e93"
+      "title": "빈 슬롯",
+      "mode": 3,
+      "target": "",
+      "start": 0,
+      "end": 0,
+      "imageRevision": "eb64cf4d9cb57a9785e4588caa35a09a98956bf4fd82d2c77ec18bff5f65d9da"
     },
     {
       "id": 11,
@@ -117,7 +117,7 @@
   "atlasRevisions": [
     "b09eafd936eca26f48285cec6bce7d1730a19a860bba1d36d007b73c75e0fa77",
     "158ab8121a9364b465dc2961f018cf8fc6b4a6053e0e22428a727c7423363acb",
-    "5a53c3a1fffcea0e49eb3e24af0b7635517285ac0cc31fe4b7db5259276d2fb1"
+    "b6b69c5736ff970180716588f5cbac0059ae6b9d6980cf73becc4113c6382197"
   ],
-  "revision": "a2e6b4883fa4226fea5c5d965b0364c1cfbdd070365733d89e7c73a7fd168dc7"
+  "revision": "76034271b1f97e91847f503aacf1a4393c0894903d1d1698cb9c73671b98412c"
 }
