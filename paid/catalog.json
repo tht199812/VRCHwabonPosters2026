@@ -56,12 +56,12 @@
     {
       "id": 6,
       "enabled": true,
-      "title": "빈 슬롯",
-      "mode": 3,
-      "target": "",
-      "start": 0,
-      "end": 0,
-      "imageRevision": "eb64cf4d9cb57a9785e4588caa35a09a98956bf4fd82d2c77ec18bff5f65d9da"
+      "title": "Dola Minio / Lumiere Hatsuhikari",
+      "mode": 0,
+      "target": "https://dola-minio.booth.pm/",
+      "start": 1798624991,
+      "end": 1799834591,
+      "imageRevision": "1bac6a0fcc0f04ce2b78943ca1fe2764baa886aa309f0500833097fcf4ffc6a5"
     },
     {
       "id": 7,
@@ -116,8 +116,8 @@
   ],
   "atlasRevisions": [
     "b09eafd936eca26f48285cec6bce7d1730a19a860bba1d36d007b73c75e0fa77",
-    "158ab8121a9364b465dc2961f018cf8fc6b4a6053e0e22428a727c7423363acb",
+    "6e318fc78056d598bd87e91ba4abda5c70e9b6d853a0f8837344b5d33be6eac0",
     "b6b69c5736ff970180716588f5cbac0059ae6b9d6980cf73becc4113c6382197"
   ],
-  "revision": "da3e4b2927b3b12c25a269e21b4f58ce8ac4845eec574ccf745c3562f2565832"
+  "revision": "94b74cca7f2aeeb307d5fd81d8b0a48915fa2e1dca632f944a210d3a75fbd2a8"
 }
